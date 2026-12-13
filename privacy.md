@@ -4,7 +4,7 @@ title: ChronoTube Privacy Policy
 
 # ChronoTube Privacy Policy
 
-Last updated: November 1, 2026
+Last updated: December 13, 2026
 
 ChronoTube is a macOS app developed for personal use. It creates
 private YouTube playlists from a creator's public videos,
@@ -33,6 +33,13 @@ through Google's website in your browser.
 Information is used to find public videos, sort them by
 publication date, create your requested playlist, display
 progress, and resume interrupted work.
+
+## Playlist visibility
+
+New playlists are created as unlisted. Anyone with the link
+can view an unlisted playlist. You can change its visibility
+in YouTube to private or public, and ChronoTube can continue
+adding videos to the same saved playlist project.
 
 ## Local storage
 
